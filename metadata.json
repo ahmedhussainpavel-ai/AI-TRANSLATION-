@@ -1,0 +1,6 @@
+{
+  "name": "Global AI Voice Translator",
+  "description": "Enterprise-grade real-time voice translator with dialect recognition, context understanding, OCR camera reader, and offline audio assistance powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
